@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @TanmayNathJha
 - 👀 I’m interested in programming
-- 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on python
 - 📫 How to reach me : tanmaynath2008@gmail.com
 
 <!---
