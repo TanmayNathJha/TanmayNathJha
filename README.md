@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @TanmayNathJha
-- 👀 I’m interested in programming
+- 👀 I’m interested in poker and bots
 - 📫 How to reach me : tanmaynath2008@gmail.com
 
 <!---
